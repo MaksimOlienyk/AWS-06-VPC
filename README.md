@@ -30,3 +30,4 @@ flowchart LR
 - [Публічна таблиця у VPC Console](evidence/public-routes.png)
 - [Приватна таблиця у VPC Console](evidence/private-routes.png)
 - [Обидві таблиці через CLI](evidence/routes-cli.png)
+- [VPC у консолі AWS](evidence/vpc-console.png)
