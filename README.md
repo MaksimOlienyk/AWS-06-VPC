@@ -24,3 +24,9 @@ flowchart LR
 ## Видалення ресурсів
 
 Після демонстрації виконайте `terraform destroy` у цьому каталозі. Виконуйте команду лише для стану цього навчального проєкту.
+
+## Підтвердження роботи
+
+- [Публічна таблиця у VPC Console](evidence/public-routes.png)
+- [Приватна таблиця у VPC Console](evidence/private-routes.png)
+- [Обидві таблиці через CLI](evidence/routes-cli.png)
